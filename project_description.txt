@@ -1,0 +1,15 @@
+Prismatic Slide Symphony
+========================
+
+Project Description
+-------------------
+Crafted a “Prismatic Slide Symphony” showcase that turns the standard Bootstrap carousel into a fully immersive slideshow experience. Each slide blends bold gradient palettes, translucent swirls, and glassmorphism wrappers to create a vivid storytelling canvas. The layout pairs the auto-playing hero carousel with complementary color cards, all wrapped in a high-contrast cosmic backdrop that feels both modern and dramatic.
+
+Technical Highlights
+--------------------
+• Implemented with Bootstrap 5’s carousel component configured via data attributes (`data-bs-ride`, `data-bs-interval`, `data-bs-pause="false"`) so the slideshow runs hands-free without custom JavaScript.
+• Layered CSS gradients, blur filters, and animated “swirl” accents produce the drifting atmospheric visuals inside each slide.
+• Responsive typographic scale and spacing use CSS clamps to keep titles readable across viewport sizes while preserving the hero feel.
+• The hero shell applies glassmorphism styling (semi-transparent background + backdrop-filter blur) and subtle inset borders to frame the carousel.
+• Supplementary palette cards reuse the slide colors and leverage Bootstrap’s grid utilities, encouraging a cohesive design story alongside the animation.
+
